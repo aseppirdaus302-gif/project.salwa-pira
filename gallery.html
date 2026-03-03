@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Glamour Salon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">Glamour<span>Salon</span></a>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="services.html">Layanan</a></li>
+                    <li><a href="gallery.html" class="active">Galeri</a></li>
+                    <li><a href="pricing.html">Harga</a></li>
+                    <li><a href="contact.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="fade-in">Galeri</h1>
+          
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons fade-in">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="haircut">Potong Rambut</button>
+                <button class="filter-btn" data-filter="color">Pewarnaan</button>
+                <button class="filter-btn" data-filter="bridal">Bridal</button>
+                <button class="filter-btn" data-filter="treatment">Perawatan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-page">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in" data-category="haircut">
+                    <img src="haircut-style.webp" alt="Haircut Style">
+                    <div class="gallery-overlay">
+                        <h3>Modern Haircut</h3>
+                        <p>Potongan layer modern</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="color">
+                    <img src="haircolor.webp" alt="Hair Color">
+                    <div class="gallery-overlay">
+                        <h3>Balayage</h3>
+                        <p>Teknik pewarnaan alami</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="bridal">
+                    <img src="bridal.webp" alt="Bridal Makeup">
+                    <div class="gallery-overlay">
+                        <h3>Bridal Makeup</h3>
+                        <p>Tata rias pengantin</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="treatment">
+                    <img src="perawatan.webp" alt="Hair Treatment">
+                    <div class="gallery-overlay">
+                        <h3>Keratin Treatment</h3>
+                        <p>Perawatan rambut</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="haircut">
+                    <img src="short-haircut.webp" alt="Short Haircut">
+                    <div class="gallery-overlay">
+                        <h3>Pixie Cut</h3>
+                        <p>Potongan rambut pendek</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="color">
+                    <img src="rambut-cerah.webp" alt="Hair Highlights">
+                    <div class="gallery-overlay">
+                        <h3>Highlights</h3>
+                        <p>Pewarnaan highlight</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="bridal">
+                    <img src="hairdo.webp" alt="Wedding Hairdo">
+                    <div class="gallery-overlay">
+                        <h3>Wedding Hairdo</h3>
+                        <p>Sanggul pengantin</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="treatment">
+                    <img src="facial.webp" alt="Facial">
+                    <div class="gallery-overlay">
+                        <h3>Facial Treatment</h3>
+                        <p>Perawatan wajah</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info fade-in">
+                    <h3>Glamour Salon</h3>
+                    <p>Membuat Anda tampil lebih cantik dan percaya diri</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/only.slw4"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/6285771161403"><i class="fab fa-whatsapp"></i></a>
+              
+                    </div>
+                </div>
+                <div class="footer-links fade-in">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="about.html">Tentang</a></li>
+                        <li><a href="services.html">Layanan</a></li>
+                        <li><a href="gallery.html">Galeri</a></li>
+                        <li><a href="pricing.html">Harga</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact fade-in">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> <a href="contact.html">Jl. kedung dalem tegal, Kab. Tangerang</a></p>
+     <p> <i class="fas fa-phone"></i> 
+  <a href="tel:+6289653634810">0896-5363-4810</a>
+</p>
+<p>
+  <i class="fas fa-envelope"></i> 
+  <a href="mailto:azzahrasalwa551@gmail.com">info@glamoursalon.com</a>
+</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Glamour Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
